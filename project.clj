@@ -13,7 +13,7 @@
                  [ring/ring-core "1.15.6"]
                  [ring/ring-defaults "0.7.1"]
                  [metosin/ring-http-response "0.9.5"]
-                 [http-kit "2.9.0-beta4"]
+                 [http-kit "2.9.0"]
                  [ring/ring-json "0.5.1"]
                  [cheshire "6.2.1"]
                  [ac.eltr/mf2clj "0.0.5"]
